@@ -1,0 +1,6 @@
+{
+  "name": "Hawyat",
+  "description": "Premium Dump Containers & Dumpsters Logistics website for Hawyat in Riyadh, Saudi Arabia, featuring dual-language English/Arabic support, fluid Apple liquid glass effect, real-time booking calculators, and Gemini-powered smart live chat support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
