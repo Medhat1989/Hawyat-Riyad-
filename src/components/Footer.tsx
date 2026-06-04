@@ -151,9 +151,12 @@ export default function Footer({ currentLang }: FooterProps) {
 
       {/* Brand Footer Row */}
       <div className="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-sans">
-        <p className="text-center md:text-left leading-relaxed">
-          {t.copyright}
-        </p>
+        <div className="text-center md:text-left leading-relaxed">
+          <p>{t.copyright}</p>
+          <p className="mt-1 text-slate-500 hover:text-brand-blue transition-colors">
+            This website designed by <strong className="text-slate-400">Medhat Khalil</strong>
+          </p>
+        </div>
         <div className="flex gap-6 font-mono text-[10px]">
           <a href="#" className="hover:text-slate-400 transition-colors">COMPLIANCE</a>
           <a href="#" className="hover:text-slate-400 transition-colors">RIYADH VISION 2030</a>
